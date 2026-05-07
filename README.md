@@ -1,0 +1,2 @@
+# https-www.academia.edu-166763680-Palliative_care_ensure_that_life_remains_meaningful
+https://www.academia.edu/166763680/Palliative_care_ensure_that_life_remains_meaningful
